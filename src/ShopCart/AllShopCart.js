@@ -9,13 +9,11 @@ function Cart() {
   const navigate = useNavigate();
   const {
     items,
-    totalItems,
     cartTotal,
     totalUniqueItems,
     updateItemQuantity,
     removeItem,
     isEmpty,
-    emptyCart,
   } = useCart();
 
   if (isEmpty) {

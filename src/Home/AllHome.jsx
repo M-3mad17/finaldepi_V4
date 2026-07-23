@@ -29,6 +29,7 @@ function AllHome() {
                   <img
                     className="position-absolute w-100 h-100"
                     src="img/carousel-1.jpg"
+                    alt="Men Fashion"
                     style={{ objectFit: "cover" }}
                   />
                   <div className="carousel-caption d-flex flex-column align-items-center justify-content-center">
@@ -42,7 +43,7 @@ function AllHome() {
                       </p>
                       <a
                         className="btn btn-outline-light py-2 px-4 mt-3 animate__animated animate__fadeInUp"
-                        href="#"
+                        href="#!"
                       >
                         Shop Now
                       </a>
@@ -56,6 +57,7 @@ function AllHome() {
                   <img
                     className="position-absolute w-100 h-100"
                     src="img/carousel-2.jpg"
+                    alt="Women Fashion"
                     style={{ objectFit: "cover" }}
                   />
                   <div className="carousel-caption d-flex flex-column align-items-center justify-content-center">
@@ -69,7 +71,7 @@ function AllHome() {
                       </p>
                       <a
                         className="btn btn-outline-light py-2 px-4 mt-3 animate__animated animate__fadeInUp"
-                        href="#"
+                        href="#!"
                       >
                         Shop Now
                       </a>
@@ -83,6 +85,7 @@ function AllHome() {
                   <img
                     className="position-absolute w-100 h-100"
                     src="img/carousel-3.jpg"
+                    alt="Kids Fashion"
                     style={{ objectFit: "cover" }}
                   />
                   <div className="carousel-caption d-flex flex-column align-items-center justify-content-center">
@@ -96,7 +99,7 @@ function AllHome() {
                       </p>
                       <a
                         className="btn btn-outline-light py-2 px-4 mt-3 animate__animated animate__fadeInUp"
-                        href="#"
+                        href="#!"
                       >
                         Shop Now
                       </a>
@@ -112,7 +115,7 @@ function AllHome() {
               <div className="offer-text">
                 <h6 className="text-white text-uppercase">Save 20%</h6>
                 <h3 className="text-white mb-3">Special Offer</h3>
-                <a href="" className="btn btn-primary">
+                <a href="#!" className="btn btn-primary">
                   Shop Now
                 </a>
               </div>
@@ -122,7 +125,7 @@ function AllHome() {
               <div className="offer-text">
                 <h6 className="text-white text-uppercase">Save 20%</h6>
                 <h3 className="text-white mb-3">Special Offer</h3>
-                <a href="" className="btn btn-primary">
+                <a href="#!" className="btn btn-primary">
                   Shop Now
                 </a>
               </div>
@@ -139,7 +142,7 @@ function AllHome() {
               className="d-flex align-items-center bg-light mb-4"
               style={{ padding: 30 }}
             >
-              <h1 className="fa fa-check text-primary m-0 mr-3" />
+              <span className="fa fa-check text-primary m-0 mr-3" aria-hidden="true" />
               <h5 className="font-weight-semi-bold m-0">Quality Product</h5>
             </div>
           </div>
@@ -148,7 +151,7 @@ function AllHome() {
               className="d-flex align-items-center bg-light mb-4"
               style={{ padding: 30 }}
             >
-              <h1 className="fa fa-shipping-fast text-primary m-0 mr-2" />
+              <span className="fa fa-shipping-fast text-primary m-0 mr-2" aria-hidden="true" />
               <h5 className="font-weight-semi-bold m-0">Free Shipping</h5>
             </div>
           </div>
@@ -157,7 +160,7 @@ function AllHome() {
               className="d-flex align-items-center bg-light mb-4"
               style={{ padding: 30 }}
             >
-              <h1 className="fas fa-exchange-alt text-primary m-0 mr-3" />
+              <span className="fas fa-exchange-alt text-primary m-0 mr-3" aria-hidden="true" />
               <h5 className="font-weight-semi-bold m-0">14-Day Return</h5>
             </div>
           </div>
@@ -166,7 +169,7 @@ function AllHome() {
               className="d-flex align-items-center bg-light mb-4"
               style={{ padding: 30 }}
             >
-              <h1 className="fa fa-phone-volume text-primary m-0 mr-3" />
+              <span className="fa fa-phone-volume text-primary m-0 mr-3" aria-hidden="true" />
               <h5 className="font-weight-semi-bold m-0">24/7 Support</h5>
             </div>
           </div>
@@ -180,7 +183,7 @@ function AllHome() {
         </h2>
         <div className="row px-xl-5 pb-3">
           <div className="col-lg-3 col-md-4 col-sm-6 pb-1">
-            <a className="text-decoration-none" href="">
+            <a className="text-decoration-none" href="#!">
               <div className="cat-item d-flex align-items-center mb-4">
                 <div
                   className="overflow-hidden"
@@ -196,7 +199,7 @@ function AllHome() {
             </a>
           </div>
           <div className="col-lg-3 col-md-4 col-sm-6 pb-1">
-            <a className="text-decoration-none" href="">
+            <a className="text-decoration-none" href="#!">
               <div className="cat-item img-zoom d-flex align-items-center mb-4">
                 <div
                   className="overflow-hidden"
@@ -212,7 +215,7 @@ function AllHome() {
             </a>
           </div>
           <div className="col-lg-3 col-md-4 col-sm-6 pb-1">
-            <a className="text-decoration-none" href="">
+            <a className="text-decoration-none" href="#!">
               <div className="cat-item img-zoom d-flex align-items-center mb-4">
                 <div
                   className="overflow-hidden"
@@ -228,7 +231,7 @@ function AllHome() {
             </a>
           </div>
           <div className="col-lg-3 col-md-4 col-sm-6 pb-1">
-            <a className="text-decoration-none" href="">
+            <a className="text-decoration-none" href="#!">
               <div className="cat-item img-zoom d-flex align-items-center mb-4">
                 <div
                   className="overflow-hidden"
@@ -244,7 +247,7 @@ function AllHome() {
             </a>
           </div>
           <div className="col-lg-3 col-md-4 col-sm-6 pb-1">
-            <a className="text-decoration-none" href="">
+            <a className="text-decoration-none" href="#!">
               <div className="cat-item img-zoom d-flex align-items-center mb-4">
                 <div
                   className="overflow-hidden"
@@ -260,7 +263,7 @@ function AllHome() {
             </a>
           </div>
           <div className="col-lg-3 col-md-4 col-sm-6 pb-1">
-            <a className="text-decoration-none" href="">
+            <a className="text-decoration-none" href="#!">
               <div className="cat-item img-zoom d-flex align-items-center mb-4">
                 <div
                   className="overflow-hidden"
@@ -276,7 +279,7 @@ function AllHome() {
             </a>
           </div>
           <div className="col-lg-3 col-md-4 col-sm-6 pb-1">
-            <a className="text-decoration-none" href="">
+            <a className="text-decoration-none" href="#!">
               <div className="cat-item img-zoom d-flex align-items-center mb-4">
                 <div
                   className="overflow-hidden"
@@ -292,7 +295,7 @@ function AllHome() {
             </a>
           </div>
           <div className="col-lg-3 col-md-4 col-sm-6 pb-1">
-            <a className="text-decoration-none" href="">
+            <a className="text-decoration-none" href="#!">
               <div className="cat-item img-zoom d-flex align-items-center mb-4">
                 <div
                   className="overflow-hidden"
@@ -308,7 +311,7 @@ function AllHome() {
             </a>
           </div>
           <div className="col-lg-3 col-md-4 col-sm-6 pb-1">
-            <a className="text-decoration-none" href="">
+            <a className="text-decoration-none" href="#!">
               <div className="cat-item img-zoom d-flex align-items-center mb-4">
                 <div
                   className="overflow-hidden"
@@ -324,7 +327,7 @@ function AllHome() {
             </a>
           </div>
           <div className="col-lg-3 col-md-4 col-sm-6 pb-1">
-            <a className="text-decoration-none" href="">
+            <a className="text-decoration-none" href="#!">
               <div className="cat-item img-zoom d-flex align-items-center mb-4">
                 <div
                   className="overflow-hidden"
@@ -340,7 +343,7 @@ function AllHome() {
             </a>
           </div>
           <div className="col-lg-3 col-md-4 col-sm-6 pb-1">
-            <a className="text-decoration-none" href="">
+            <a className="text-decoration-none" href="#!">
               <div className="cat-item img-zoom d-flex align-items-center mb-4">
                 <div
                   className="overflow-hidden"
@@ -356,7 +359,7 @@ function AllHome() {
             </a>
           </div>
           <div className="col-lg-3 col-md-4 col-sm-6 pb-1">
-            <a className="text-decoration-none" href="">
+            <a className="text-decoration-none" href="#!">
               <div className="cat-item img-zoom d-flex align-items-center mb-4">
                 <div
                   className="overflow-hidden"
@@ -389,22 +392,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -433,22 +436,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -477,22 +480,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -521,22 +524,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -565,22 +568,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -609,22 +612,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -653,22 +656,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -697,22 +700,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -744,7 +747,7 @@ function AllHome() {
               <div className="offer-text">
                 <h6 className="text-white text-uppercase">Save 20%</h6>
                 <h3 className="text-white mb-3">Special Offer</h3>
-                <a href="" className="btn btn-primary">
+                <a href="#!" className="btn btn-primary">
                   Shop Now
                 </a>
               </div>
@@ -756,7 +759,7 @@ function AllHome() {
               <div className="offer-text">
                 <h6 className="text-white text-uppercase">Save 20%</h6>
                 <h3 className="text-white mb-3">Special Offer</h3>
-                <a href="" className="btn btn-primary">
+                <a href="#!" className="btn btn-primary">
                   Shop Now
                 </a>
               </div>
@@ -780,22 +783,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -824,22 +827,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -868,22 +871,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -912,22 +915,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -956,22 +959,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -1000,22 +1003,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -1044,22 +1047,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">
@@ -1088,22 +1091,22 @@ function AllHome() {
                   alt=""
                 />
                 <div className="product-action">
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-shopping-cart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="far fa-heart" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-sync-alt" />
                   </a>
-                  <a className="btn btn-outline-dark btn-square" href="">
+                  <a className="btn btn-outline-dark btn-square" href="#!">
                     <i className="fa fa-search" />
                   </a>
                 </div>
               </div>
               <div className="text-center py-4">
-                <a className="h6 text-decoration-none text-truncate" href="">
+                <a className="h6 text-decoration-none text-truncate" href="#!">
                   Product Name Goes Here
                 </a>
                 <div className="d-flex align-items-center justify-content-center mt-2">

@@ -47,13 +47,7 @@ function AllShop() {
 
   const {
     items,
-    totalItems,
-    cartTotal,
-    totalUniqueItems,
     updateItemQuantity,
-    removeItem,
-    isEmpty,
-    emptyCart,
   } = useCart();
 
   const { favorites, addToFavorites, removeFromFavorites } = useFavorites();
@@ -225,6 +219,7 @@ function AllShop() {
                         />
                         <div className="product-action">
                           <a
+                            href="#!"
                             className="btn btn-outline-dark btn-square"
                             onClick={() => {
                               // لو المنتج موجود في الكارت بالفعل
@@ -251,6 +246,7 @@ function AllShop() {
                           </a>
 
                           <a
+                            href="#!"
                             className="btn btn-outline-dark btn-square"
                             onClick={() => {
                               const exists = favorites.find(
@@ -358,7 +354,7 @@ function AllShop() {
                   >
                     <a
                       className="page-link"
-                      href="#"
+                      href="#!"
                       onClick={() => goToPage(currentPage - 1)}
                     >
                       Previous
@@ -374,7 +370,7 @@ function AllShop() {
                     >
                       <a
                         className="page-link"
-                        href="#"
+                        href="#!"
                         onClick={() => goToPage(i + 1)}
                       >
                         {i + 1}
@@ -389,7 +385,7 @@ function AllShop() {
                   >
                     <a
                       className="page-link"
-                      href="#"
+                      href="#!"
                       onClick={() => goToPage(currentPage + 1)}
                     >
                       Next

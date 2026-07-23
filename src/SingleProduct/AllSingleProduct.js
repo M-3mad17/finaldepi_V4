@@ -10,7 +10,7 @@ function AllSingleProduct() {
   const { id } = useParams();
   const data = useContext(apiValue);
 
-  const product = data.find((item) => item.id == id);
+  const product = data.find((item) => item.id === id);
 
   const [mainImg, setMainImg] = useState(product?.images[0]);
   const [zoom, setZoom] = useState(false);
@@ -76,6 +76,7 @@ function AllSingleProduct() {
                 <img
                   key={i}
                   src={img}
+                  alt={product.title}
                   onClick={() => setMainImg(img)}
                   style={{
                     width: "70px",

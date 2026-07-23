@@ -31,27 +31,27 @@ function Footer() {
                   Quick Shop
                 </h5>
                 <div className="d-flex flex-column justify-content-start">
-                  <a className="text-secondary mb-2" href="#">
+                  <a className="text-secondary mb-2" href="#!">
                     <i className="fa fa-angle-right mr-2" />
                     Home
                   </a>
-                  <a className="text-secondary mb-2" href="#">
+                  <a className="text-secondary mb-2" href="#!">
                     <i className="fa fa-angle-right mr-2" />
                     Our Shop
                   </a>
-                  <a className="text-secondary mb-2" href="#">
+                  <a className="text-secondary mb-2" href="#!">
                     <i className="fa fa-angle-right mr-2" />
                     Shop Detail
                   </a>
-                  <a className="text-secondary mb-2" href="#">
+                  <a className="text-secondary mb-2" href="#!">
                     <i className="fa fa-angle-right mr-2" />
                     Shopping Cart
                   </a>
-                  <a className="text-secondary mb-2" href="#">
+                  <a className="text-secondary mb-2" href="#!">
                     <i className="fa fa-angle-right mr-2" />
                     Checkout
                   </a>
-                  <a className="text-secondary" href="#">
+                  <a className="text-secondary" href="#!">
                     <i className="fa fa-angle-right mr-2" />
                     Contact Us
                   </a>
@@ -62,27 +62,27 @@ function Footer() {
                   My Account
                 </h5>
                 <div className="d-flex flex-column justify-content-start">
-                  <a className="text-secondary mb-2" href="#">
+                  <a className="text-secondary mb-2" href="#!">
                     <i className="fa fa-angle-right mr-2" />
                     Home
                   </a>
-                  <a className="text-secondary mb-2" href="#">
+                  <a className="text-secondary mb-2" href="#!">
                     <i className="fa fa-angle-right mr-2" />
                     Our Shop
                   </a>
-                  <a className="text-secondary mb-2" href="#">
+                  <a className="text-secondary mb-2" href="#!">
                     <i className="fa fa-angle-right mr-2" />
                     Shop Detail
                   </a>
-                  <a className="text-secondary mb-2" href="#">
+                  <a className="text-secondary mb-2" href="#!">
                     <i className="fa fa-angle-right mr-2" />
                     Shopping Cart
                   </a>
-                  <a className="text-secondary mb-2" href="#">
+                  <a className="text-secondary mb-2" href="#!">
                     <i className="fa fa-angle-right mr-2" />
                     Checkout
                   </a>
-                  <a className="text-secondary" href="#">
+                  <a className="text-secondary" href="#!">
                     <i className="fa fa-angle-right mr-2" />
                     Contact Us
                   </a>
@@ -109,16 +109,16 @@ function Footer() {
                   Follow Us
                 </h6>
                 <div className="d-flex">
-                  <a className="btn btn-primary btn-square mr-2" href="#">
+                  <a className="btn btn-primary btn-square mr-2" href="#!">
                     <i className="fab fa-twitter" />
                   </a>
-                  <a className="btn btn-primary btn-square mr-2" href="#">
+                  <a className="btn btn-primary btn-square mr-2" href="#!">
                     <i className="fab fa-facebook-f" />
                   </a>
-                  <a className="btn btn-primary btn-square mr-2" href="#">
+                  <a className="btn btn-primary btn-square mr-2" href="#!">
                     <i className="fab fa-linkedin-in" />
                   </a>
-                  <a className="btn btn-primary btn-square" href="#">
+                  <a className="btn btn-primary btn-square" href="#!">
                     <i className="fab fa-instagram" />
                   </a>
                 </div>
@@ -133,7 +133,7 @@ function Footer() {
           <div className="col-md-6 px-xl-0">
             <p className="mb-md-0 text-center text-md-left text-secondary">
               ©{" "}
-              <a className="text-primary" href="#">
+              <a className="text-primary" href="#!">
                 Domain
               </a>
               . All Rights Reserved.
